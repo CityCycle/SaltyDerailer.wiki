@@ -9,6 +9,6 @@
 - Show price model.
 
 ### Tech and Data Links
-[Ionic Framework](http://ionicframework.com/)
+- [Ionic Framework](http://ionicframework.com/)
 
 ### [Other Important Links](https://github.com/CityCycle/SaltyDerailer/wiki/Links-to-Things)
