@@ -8,5 +8,7 @@
 - Show city bike lanes on the map.  
 - Show price model.
 
+### Tech and Data Links
+[Ionic Framework](http://ionicframework.com/)
 
-[Important Links](https://github.com/CityCycle/SaltyDerailer/wiki/Links-to-Things)
+### [Other Important Links](https://github.com/CityCycle/SaltyDerailer/wiki/Links-to-Things)
